@@ -1,7 +1,7 @@
 {
   "name": "example-app-spm",
   "private": true,
-  "version": "3.1.7",
+  "version": "4.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",

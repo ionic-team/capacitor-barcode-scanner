@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [4.0.0](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.7...v4.0.0) (2026-11-30)
+
+
+### Features
+
+* support Capacitor 9 ([c7145d7](https://github.com/ionic-team/capacitor-barcode-scanner/commit/c7145d787084906441706cd533b774b16956bf79))
+
+
+### BREAKING CHANGES
+
+* requires Capacitor 9 (@capacitor/core >=9.0.0)
+
+
+
+
+
 ## [3.1.7](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.5...v3.1.7) (2026-11-30)
 
 

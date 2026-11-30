@@ -27,17 +27,17 @@ importers:
   example-app:
     dependencies:
       '@capacitor/android':
-        specifier: next
-        version: 9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.0.0)
       '@capacitor/barcode-scanner':
         specifier: workspace:*
         version: link:../plugin
       '@capacitor/core':
-        specifier: next
-        version: 9.0.0-rc.1
+        specifier: ^9.0.0
+        version: 9.0.0
       '@capacitor/ios':
-        specifier: next
-        version: 9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.0.0)
       '@ionic/react':
         specifier: ^8.7.9
         version: 8.8.19(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -61,8 +61,8 @@ importers:
         version: 5.3.4(react@19.3.0)
     devDependencies:
       '@capacitor/cli':
-        specifier: next
-        version: 9.0.0-rc.1
+        specifier: ^9.0.0
+        version: 9.0.0
       '@eslint/js':
         specifier: ^10.0.0
         version: 10.0.1(eslint@10.11.0)
@@ -133,11 +133,11 @@ importers:
         specifier: workspace:*
         version: link:../plugin
       '@capacitor/core':
-        specifier: next
-        version: 9.0.0-rc.1
+        specifier: ^9.0.0
+        version: 9.0.0
       '@capacitor/ios':
-        specifier: next
-        version: 9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.0.0)
       '@ionic/react':
         specifier: ^8.7.9
         version: 8.8.19(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -161,8 +161,8 @@ importers:
         version: 5.3.4(react@19.3.0)
     devDependencies:
       '@capacitor/cli':
-        specifier: next
-        version: 9.0.0-rc.1
+        specifier: ^9.0.0
+        version: 9.0.0
       '@eslint/js':
         specifier: ^10.0.0
         version: 10.0.1(eslint@10.11.0)
@@ -234,17 +234,17 @@ importers:
         version: 2.3.8
     devDependencies:
       '@capacitor/android':
-        specifier: next
-        version: 9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.0.0)
       '@capacitor/core':
-        specifier: next
-        version: 9.0.0-rc.1
+        specifier: ^9.0.0
+        version: 9.0.0
       '@capacitor/docgen':
         specifier: ^0.3.1
         version: 0.3.1
       '@capacitor/ios':
-        specifier: next
-        version: 9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)
+        specifier: ^9.0.0
+        version: 9.0.0(@capacitor/core@9.0.0)
       '@ionic/eslint-config':
         specifier: ^0.5.0
         version: 0.5.0(@typescript-eslint/utils@8.71.0(eslint@10.11.0)(typescript@5.9.3))(eslint@10.11.0)(typescript@5.9.3)
@@ -812,28 +812,28 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@capacitor/android@9.0.0-rc.1':
-    resolution: {integrity: sha512-RXMjBPjrzkOha/PnmER6ZrqT+ikemECu6CroaF900HTLcJqP5q65AbTeWCpqiLPSmYk3+so2AFqGClfFRL04sQ==}
+  '@capacitor/android@9.0.0':
+    resolution: {integrity: sha512-Utw6UPfVUytTRgcaN7ijBci8YJGLqQnzpvfYIvmSwjm/3h4i9AHoUNlae+rlCoDbgXfVTYpoCkH9Z+hthLZDmQ==}
     peerDependencies:
-      '@capacitor/core': ^9.0.0-rc.1
+      '@capacitor/core': ^9.0.0
 
-  '@capacitor/cli@9.0.0-rc.1':
-    resolution: {integrity: sha512-D20Oz1Qvtvu6vewlXmzxfSEYApGINS+ZX4wQ5S0Wwm+mZ0TyEnr5POI5Np6gK7orgT+Omi1RCZSLL1BOeP1lnw==}
+  '@capacitor/cli@9.0.0':
+    resolution: {integrity: sha512-TrhLREreSMRntQeQd2vNJRgj8JkI6oELhjvSYQihA9Otjek76gd+gbG248+xKUBXwb0q6YDm+eRceC+KnFDbIg==}
     engines: {node: '>=24.0.0'}
     hasBin: true
 
-  '@capacitor/core@9.0.0-rc.1':
-    resolution: {integrity: sha512-1rYkxrPjhAXf3uPY7Q/dIbvNZSmXKqZBdz/CTXzlQkLWb1n/ziqmuC0vtUEFogjxLGFbIKBChK4bflJa7g7JYA==}
+  '@capacitor/core@9.0.0':
+    resolution: {integrity: sha512-LbXWyB/KpqpKUxabIkhEK7KRjkNXaX8IBwm5zQyCpDbL2FAS6XNGmfyoSl+X6Mg4+z5XUYJXWYO3GAVx5QZRMQ==}
 
   '@capacitor/docgen@0.3.1':
     resolution: {integrity: sha512-WBdAUquQC4hiZOVk1YbY5Rs3vlDrNdCGt3KGnMa2dc2UBa91Q7PQ/jLW/oZyfVIfiXWu7t1KUhhM3MyiZepUrQ==}
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  '@capacitor/ios@9.0.0-rc.1':
-    resolution: {integrity: sha512-4sPuOr9pYO3xP8NkxT8Kq3rhmn1lrP5sE3IoYhryiN2JrDAkFX1q5Dl3mkO4JFSXJGFY6xuO35RX6+ka9VbRMQ==}
+  '@capacitor/ios@9.0.0':
+    resolution: {integrity: sha512-7gpian5iCiUzWNDFbPDEr9Du7cyvgwLR1+bG2gbaow0hyscW1Smg0gihtFtyf4L2ojLy69+1wrgIJYa9RPzQ3Q==}
     peerDependencies:
-      '@capacitor/core': ^9.0.0-rc.1
+      '@capacitor/core': ^9.0.0
 
   '@csstools/color-helpers@6.1.1':
     resolution: {integrity: sha512-gLNsunvwf3mCi5u5o46/Z/JcJMnhbHSaZ69rkgPzNM3J4s8hWwpPUQB6/tt0EDFyCiWzxANlx+2LJwpYj4zS1w==}
@@ -5950,11 +5950,11 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@capacitor/android@9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)':
+  '@capacitor/android@9.0.0(@capacitor/core@9.0.0)':
     dependencies:
-      '@capacitor/core': 9.0.0-rc.1
+      '@capacitor/core': 9.0.0
 
-  '@capacitor/cli@9.0.0-rc.1':
+  '@capacitor/cli@9.0.0':
     dependencies:
       '@ionic/cli-framework-output': 2.2.8
       '@ionic/utils-subprocess': 3.0.1
@@ -5978,7 +5978,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@capacitor/core@9.0.0-rc.1':
+  '@capacitor/core@9.0.0':
     dependencies:
       tslib: 2.9.1
 
@@ -5989,9 +5989,9 @@ snapshots:
       minimist: 1.2.8
       typescript: 4.2.4
 
-  '@capacitor/ios@9.0.0-rc.1(@capacitor/core@9.0.0-rc.1)':
+  '@capacitor/ios@9.0.0(@capacitor/core@9.0.0)':
     dependencies:
-      '@capacitor/core': 9.0.0-rc.1
+      '@capacitor/core': 9.0.0
 
   '@csstools/color-helpers@6.1.1': {}
 
@@ -6053,7 +6053,7 @@ snapshots:
   '@emnapi/core@1.4.5':
     dependencies:
       '@emnapi/wasi-threads': 1.0.4
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@emnapi/runtime@1.10.0':
     dependencies:
@@ -6062,11 +6062,11 @@ snapshots:
 
   '@emnapi/runtime@1.4.5':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@emnapi/wasi-threads@1.0.4':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@emnapi/wasi-threads@1.2.1':
     dependencies:
@@ -6344,7 +6344,7 @@ snapshots:
     dependencies:
       '@stencil/core': 4.43.5
       ionicons: 8.1.0
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@ionic/eslint-config@0.5.0(@typescript-eslint/utils@8.71.0(eslint@10.11.0)(typescript@5.9.3))(eslint@10.11.0)(typescript@5.9.3)':
     dependencies:
@@ -6996,7 +6996,7 @@ snapshots:
 
   '@tybys/wasm-util@0.9.0':
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   '@types/aria-query@5.0.4': {}
 

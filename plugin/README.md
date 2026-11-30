@@ -9,6 +9,8 @@ npm install @capacitor/barcode-scanner
 npx cap sync
 ```
 
+Note: version 4.x requires Capacitor 9 (`@capacitor/core` >= 9.0.0). For Capacitor 8 projects, use version 3.1.5 or earlier 3.x releases.
+
 #### Android
 
 Note: Android with `ZXING` scanning library supports all formats, while `MLKIT` supports all except `MAXICODE`, `RSS_14`, `RSS_EXPANDED` and `UPC_EAN_EXTENSION` - using one of these in `hint` will default to scanning any format.

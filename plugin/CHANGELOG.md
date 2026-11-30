@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.7](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.5...v3.1.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#154](https://github.com/ionic-team/capacitor-barcode-scanner/issues/154)) ([a836c89](https://github.com/ionic-team/capacitor-barcode-scanner/commit/a836c89a944787f99c0f8ee787c624219696acd6))
+* **android:** keep Firebase registrars from R8 ([86f0304](https://github.com/ionic-team/capacitor-barcode-scanner/commit/86f030473583d67270f00b5c262648903b4b74db))
+
+
+
+
+
 ## [3.1.5](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.4...v3.1.5) (2026-11-27)
 
 

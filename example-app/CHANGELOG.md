@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.7](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.5...v3.1.7) (2026-11-30)
+
+**Note:** Version bump only for package example-app
+
+
+
+
+
 ## [3.1.5](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.4...v3.1.5) (2026-11-27)
 
 **Note:** Version bump only for package example-app

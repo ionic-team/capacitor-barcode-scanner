@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.6](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.5...v3.1.6) (2026-12-09)
+
+
+### Bug Fixes
+
+* **android:** bump ionbarcode-android to 2.1.3 ([#162](https://github.com/ionic-team/capacitor-barcode-scanner/issues/162)) ([53ba490](https://github.com/ionic-team/capacitor-barcode-scanner/commit/53ba49091b2c9af6ca4e72e66e4c3683222873e1))
+
+
+
+
+
 ## [3.1.5](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.4...v3.1.5) (2026-11-27)
 
 

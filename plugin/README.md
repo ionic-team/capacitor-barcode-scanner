@@ -5,7 +5,7 @@ Capacitor plugin using Outsystems Barcode libs
 ## Install
 
 ```bash
-npm install @capacitor/barcode-scanner
+npm install @capacitor/barcode-scanner@latest-8
 npx cap sync
 ```
 

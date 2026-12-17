@@ -34,6 +34,7 @@ class CapacitorBarcodeScanner {
     options.scanOrientation =
       options.scanOrientation ||
       CapacitorBarcodeScannerScanOrientation.ADAPTIVE; // Set scanOrientation to 'ADAPTIVE' if not provided.
+    options.vibrateOnScan = options.vibrateOnScan ?? true; // Set vibrateOnScan to true if not provided.
     return CapacitorBarcodeScannerImpl.scanBarcode(options);
   }
 }

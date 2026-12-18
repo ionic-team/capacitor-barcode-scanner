@@ -82,6 +82,14 @@ export type CapacitorBarcodeScannerOptions = {
    * When omitted, no accessibility label is set. Has no effect on web.
    */
   torchButtonOffAccessibilityLabel?: string;
+  /**
+   * Whether the device vibrates when a code is recognised.
+   * Set it to `true` to enable the vibration. By default, the device does not vibrate.
+   * Has no effect on web.
+   *
+   * @default false
+   */
+  vibrateOnScan?: boolean;
   android?: {
     scanningLibrary?: CapacitorBarcodeScannerAndroidScanningLibrary;
   };

@@ -33,7 +33,7 @@ const Home: React.FC = () => {
   const [scanInstructions, setScanInstructions] = useState("Please scan a barcode");
   const [scanButton, setScanButton] = useState(false);
   const [scanText, setScanText] = useState("Scan");
-  const [vibrateOnScan, setVibrateOnScan] = useState(true);
+  const [vibrateOnScan, setVibrateOnScan] = useState(false);
   const [cameraDirection, setCameraDirection] = useState<CapacitorBarcodeScannerCameraDirection>(CapacitorBarcodeScannerCameraDirection.BACK);
   const [scanOrientation, setScanOrientation] = useState<CapacitorBarcodeScannerScanOrientation>(CapacitorBarcodeScannerScanOrientation.ADAPTIVE);
   const [androidScanningLibrary, setAndroidScanningLibrary] = useState<CapacitorBarcodeScannerAndroidScanningLibrary>(CapacitorBarcodeScannerAndroidScanningLibrary.ZXING);

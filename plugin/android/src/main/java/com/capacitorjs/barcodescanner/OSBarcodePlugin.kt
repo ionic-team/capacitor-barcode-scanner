@@ -42,7 +42,7 @@ class CapacitorBarcodeScannerPlugin : Plugin() {
         val cancelButtonAccessibilityLabel = call.getString("cancelButtonAccessibilityLabel")
         val torchButtonOnAccessibilityLabel = call.getString("torchButtonOnAccessibilityLabel")
         val torchButtonOffAccessibilityLabel = call.getString("torchButtonOffAccessibilityLabel")
-        val vibrateOnScan = call.getBoolean("vibrateOnScan", true) ?: true
+        val vibrateOnScan = call.getBoolean("vibrateOnScan", false) ?: false
 
         val parameters = OSBARCScanParameters(
                 scanInstructions = scanInstructions,

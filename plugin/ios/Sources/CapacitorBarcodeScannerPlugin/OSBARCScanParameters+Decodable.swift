@@ -39,7 +39,7 @@ extension OSBARCScanParameters: Decodable {
         let cancelButtonAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .cancelButtonAccessibilityLabel)
         let torchButtonOnAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOnAccessibilityLabel)
         let torchButtonOffAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOffAccessibilityLabel)
-        let vibrateOnScan = try container.decodeIfPresent(Bool.self, forKey: .vibrateOnScan) ?? true
+        let vibrateOnScan = try container.decodeIfPresent(Bool.self, forKey: .vibrateOnScan) ?? false
 
         self.init(
             scanInstructions: scanInstructions,

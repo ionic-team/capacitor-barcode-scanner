@@ -33,6 +33,7 @@ const Home: React.FC = () => {
   const [scanInstructions, setScanInstructions] = useState("Please scan a barcode");
   const [scanButton, setScanButton] = useState(false);
   const [scanText, setScanText] = useState("Scan");
+  const [vibrateOnScan, setVibrateOnScan] = useState(true);
   const [cameraDirection, setCameraDirection] = useState<CapacitorBarcodeScannerCameraDirection>(CapacitorBarcodeScannerCameraDirection.BACK);
   const [scanOrientation, setScanOrientation] = useState<CapacitorBarcodeScannerScanOrientation>(CapacitorBarcodeScannerScanOrientation.ADAPTIVE);
   const [androidScanningLibrary, setAndroidScanningLibrary] = useState<CapacitorBarcodeScannerAndroidScanningLibrary>(CapacitorBarcodeScannerAndroidScanningLibrary.ZXING);
@@ -48,6 +49,7 @@ const Home: React.FC = () => {
         scanText: scanText,
         cameraDirection: cameraDirection,
         scanOrientation: scanOrientation,
+        vibrateOnScan: vibrateOnScan,
         cancelButtonAccessibilityLabel: "Cancel scanning",
         torchButtonOnAccessibilityLabel: "Turn off flashlight",
         torchButtonOffAccessibilityLabel: "Turn on flashlight",
@@ -142,6 +144,14 @@ const Home: React.FC = () => {
               placeholder="Enter button text"
             />
           </IonItem>)}
+
+          <IonItem>
+            <IonLabel>Vibrate On Scan</IonLabel>
+            <IonToggle
+              checked={vibrateOnScan}
+              onIonChange={(e) => setVibrateOnScan(e.detail.checked)}
+            />
+          </IonItem>
 
           <IonItem>
             <IonLabel>Camera Direction</IonLabel>

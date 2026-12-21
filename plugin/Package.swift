@@ -20,7 +20,10 @@ let package = Package(
                 .product(name: "Capacitor", package: "capacitor"),
                 .product(name: "OSBarcodeLib", package: "OSBarcodeLib-iOS")
             ],
-            path: "ios/Sources/CapacitorBarcodeScannerPlugin"),
+            path: "ios/Sources/CapacitorBarcodeScannerPlugin",
+            // SPM resolves OSBarcodeLib 3.1.0+, which has vibrateOnScan. The CocoaPods
+            // podspec pins 3.0.1 (3.1.0 is not on the read-only trunk) and does not set this flag.
+            swiftSettings: [.define("OSBARCODELIB_VIBRATE_ON_SCAN")]),
         .testTarget(
             name: "CapacitorBarcodeScannerPluginTests",
             dependencies: ["CapacitorBarcodeScannerPlugin"],

@@ -84,7 +84,7 @@ export type CapacitorBarcodeScannerOptions = {
    */
   torchButtonOffAccessibilityLabel?: string;
   /**
-   * Whether the device vibrates when a code is recognised.
+   * Whether the device vibrates when a code is recognised or the scan button is toggled on.
    * Set it to `true` to enable the vibration. By default, the device does not vibrate.
    * On iOS, only available with Swift Package Manager: it is ignored when the project uses CocoaPods.
    * Has no effect on web.

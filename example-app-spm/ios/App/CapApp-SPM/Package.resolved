@@ -1,21 +1,12 @@
 {
   "pins" : [
     {
-      "identity" : "capacitor",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/ionic-team/capacitor.git",
-      "state" : {
-        "revision" : "9492c9fff96e51aa00eed837938eacae62140faa",
-        "version" : "9.0.0-alpha.7"
-      }
-    },
-    {
       "identity" : "osbarcodelib-ios",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/OutSystems/OSBarcodeLib-iOS.git",
       "state" : {
-        "revision" : "c97a837b5faaca004b28c03c309a1578f2bd6c21",
-        "version" : "3.0.0"
+        "revision" : "c4cfe4de0d8e9803478e4624bafcf1e914d9eaf2",
+        "version" : "3.0.1"
       }
     }
   ],

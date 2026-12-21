@@ -86,6 +86,7 @@ export type CapacitorBarcodeScannerOptions = {
   /**
    * Whether the device vibrates when a code is recognised.
    * Set it to `true` to enable the vibration. By default, the device does not vibrate.
+   * On iOS, only available with Swift Package Manager: it is ignored when the project uses CocoaPods.
    * Has no effect on web.
    *
    * @default false

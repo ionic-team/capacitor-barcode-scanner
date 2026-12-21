@@ -1,12 +1,12 @@
 PODS:
-  - Capacitor (9.0.0-rc.1)
-  - CapacitorBarcodeScanner (3.1.4):
+  - Capacitor (9.0.0)
+  - CapacitorBarcodeScanner (4.0.1):
     - Capacitor
     - OSBarcodeLib (= 3.0.1)
   - OSBarcodeLib (3.0.1)
 
 DEPENDENCIES:
-  - "Capacitor (from `../../../node_modules/.pnpm/@capacitor+ios@9.0.0-rc.1_@capacitor+core@9.0.0-rc.1/node_modules/@capacitor/ios`)"
+  - "Capacitor (from `../../../node_modules/.pnpm/@capacitor+ios@9.0.0_@capacitor+core@9.0.0/node_modules/@capacitor/ios`)"
   - CapacitorBarcodeScanner (from `../../../plugin`)
 
 SPEC REPOS:
@@ -15,15 +15,15 @@ SPEC REPOS:
 
 EXTERNAL SOURCES:
   Capacitor:
-    :path: "../../../node_modules/.pnpm/@capacitor+ios@9.0.0-rc.1_@capacitor+core@9.0.0-rc.1/node_modules/@capacitor/ios"
+    :path: "../../../node_modules/.pnpm/@capacitor+ios@9.0.0_@capacitor+core@9.0.0/node_modules/@capacitor/ios"
   CapacitorBarcodeScanner:
     :path: "../../../plugin"
 
 SPEC CHECKSUMS:
-  Capacitor: 7a087d71dd88be2541e23fbed8185e5cdde27926
-  CapacitorBarcodeScanner: 7b5fb65718dd62597a5138e189fbb7ca23eca9f5
+  Capacitor: 88101181d0a7c34bde39482f1a2b4f1e322c2658
+  CapacitorBarcodeScanner: 5f62b626f1d62299a621985c82c93a2302df7035
   OSBarcodeLib: 49fdce5186b196d7782f264e28b080c8e81c95d6
 
-PODFILE CHECKSUM: 87d7e101b9dbe91811ea3575bcf1fd386d061ac7
+PODFILE CHECKSUM: 9a56e89a8f7150006e76f08c4f9de28b9a67e978
 
-COCOAPODS: 1.16.2
+COCOAPODS: 1.17.0

@@ -13,6 +13,7 @@ extension OSBARCScanParameters: Decodable {
         case cancelButtonAccessibilityLabel
         case torchButtonOnAccessibilityLabel
         case torchButtonOffAccessibilityLabel
+        case vibrateOnScan
     }
 
     public init(from decoder: Decoder) throws {
@@ -39,6 +40,21 @@ extension OSBARCScanParameters: Decodable {
         let torchButtonOnAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOnAccessibilityLabel)
         let torchButtonOffAccessibilityLabel = try container.decodeIfPresent(String.self, forKey: .torchButtonOffAccessibilityLabel)
 
+        #if OSBARCODELIB_VIBRATE_ON_SCAN
+        let vibrateOnScan = try container.decodeIfPresent(Bool.self, forKey: .vibrateOnScan) ?? false
+        self.init(
+            scanInstructions: scanInstructions,
+            scanButtonText: scanButtonText,
+            cameraDirection: cameraDirection,
+            scanOrientation: scanOrientation,
+            hint: hint,
+            cancelButtonAccessibilityLabel: cancelButtonAccessibilityLabel,
+            torchButtonOnAccessibilityLabel: torchButtonOnAccessibilityLabel,
+            torchButtonOffAccessibilityLabel: torchButtonOffAccessibilityLabel,
+            vibrateOnScan: vibrateOnScan
+        )
+        #else
+        // OSBarcodeLib 3.0.x (CocoaPods) has no vibrateOnScan: the option is ignored.
         self.init(
             scanInstructions: scanInstructions,
             scanButtonText: scanButtonText,
@@ -49,5 +65,6 @@ extension OSBARCScanParameters: Decodable {
             torchButtonOnAccessibilityLabel: torchButtonOnAccessibilityLabel,
             torchButtonOffAccessibilityLabel: torchButtonOffAccessibilityLabel
         )
+        #endif
     }
 }

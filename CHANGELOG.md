@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.2.0](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.7...v3.2.0) (2026-12-22)
+
+
+### Features
+
+* add vibrateOnScan option to control vibration on scan ([#166](https://github.com/ionic-team/capacitor-barcode-scanner/issues/166)) ([a09b443](https://github.com/ionic-team/capacitor-barcode-scanner/commit/a09b443ef8283b49631924231d6af68b5e4582c6))
+
+
+
+
+
 ## [3.1.7](https://github.com/ionic-team/capacitor-barcode-scanner/compare/v3.1.6...v3.1.7) (2026-12-21)
 
 **Note:** Version bump only for package root
